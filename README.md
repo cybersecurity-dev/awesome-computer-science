@@ -1,5 +1,54 @@
 <div align="center">
 
+```mermaid
+flowchart TB
+    CS["Computer Science"]
+    CS --> T["Theoretical Computer Science"]
+    CS --> S["Computer Systems"]
+    CS --> SE["Software Engineering & Programming"]
+    CS --> AI["Artificial Intelligence & Data"]
+    CS --> N["Networks & Security"]
+    CS --> H["Human-Centered & Interdisciplinary Computing"]
+
+    T --> ALG["Algorithms & Complexity"]
+    T --> COMP["Computability & Automata"]
+    T --> LOG["Logic & Formal Methods"]
+    T --> CRY["Cryptography Theory"]
+
+    S --> ARCH["Computer Architecture"]
+    S --> OS["Operating Systems"]
+    S --> DIST["Distributed & Cloud Systems"]
+    S --> EMB["Embedded & Real-Time Systems"]
+
+    SE --> PL["Programming Languages & Compilers"]
+    SE --> DEV["Software Design & Development"]
+    SE --> TEST["Testing & Verification"]
+    SE --> DB["Databases & Information Systems"]
+
+    AI --> ML["Machine Learning & Deep Learning"]
+    AI --> NLP["Natural Language Processing"]
+    AI --> CV["Computer Vision & Robotics"]
+    AI --> DATA["Data Science & Mining"]
+
+    N --> NET["Computer Networks"]
+    N --> CYB["Cybersecurity"]
+    N --> PRIV["Privacy & Applied Cryptography"]
+    N --> SEC["System & Network Security"]
+
+    H --> HCI["Human-Computer Interaction"]
+    H --> GRAPH["Computer Graphics & Visualization"]
+    H --> BIO["Bioinformatics & Scientific Computing"]
+    H --> ETH["Computing Ethics & Society"]
+
+    classDef root fill:#17365d,color:#fff,stroke:#10263f,stroke-width:3px
+    classDef domain fill:#dceafd,color:#15365b,stroke:#3b78ae,stroke-width:2px
+    classDef leaf fill:#f5f8fc,color:#243447,stroke:#9bb1c9
+
+    class CS root
+    class T,S,SE,AI,N,H domain
+    class ALG,COMP,LOG,CRY,ARCH,OS,DIST,EMB,PL,DEV,TEST,DB,ML,NLP,CV,DATA,NET,CYB,PRIV,SEC,HCI,GRAPH,BIO,ETH leaf
+```
+
 # **`Awesome`** [Computer Science](https://wikipedia.org/wiki/Computer_science) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 </div>
 
